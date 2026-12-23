@@ -24,3 +24,7 @@ Unfortunatly it is not possible to use a bmp280 sensor, I have ported the librar
 
 # Quick altimeter Presentation 
 You can take a look at the following YouTube video for a quick overview of the altimeter
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
